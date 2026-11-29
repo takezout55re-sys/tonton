@@ -4,7 +4,7 @@
 $newsList = array(
     array('date' => '2026.11.30', 'text' => '行事予定（12月）', 'link' => '/schedule/'),
     array('date' => '2026.11.30', 'text' => 'マンガでわかる！とんとんの日常「短くたって」', 'link' => '/tonton-manga/'),
-    array('date' => '2026.11.30', 'text' => 'とんとんのひとこま', 'link' => '/tonton-hitokoma/'),
+    array('date' => '2026.11.30', 'text' => 'とんとんのgit add .ひとこま', 'link' => '/tonton-hitokoma/'),
     array('date' => '2026.9.30', 'text' => '行事予定（10月）', 'link' => '/schedule/'),
     array('date' => '2026.9.30', 'text' => 'マンガでわかる！とんとんの日常「お手伝い」', 'link' => '/tonton-manga/'),
     array('date' => '2026.9.30', 'text' => 'とんとんのひとこま', 'link' => '/tonton-hitokoma/'),
